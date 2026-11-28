@@ -10,7 +10,7 @@ int main() {
     std::cout << "لعبة تخمين الرقم (من 1 إلى 100)!\n";
 
     while (guess != number) {
-        std::cout << "أدخل تخمينك: ";
+        std::cout << "أدخل تتتتتتخمينك: ";
         std::cin >> guess;
 
         if (guess > number)
