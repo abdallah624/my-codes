@@ -1,25 +1,19 @@
-#include <iostream>
-#include <cstdlib>
-#include <ctime>
+#include<iostream>
+using namespace std;
 
 int main() {
-    std::srand(static_cast<unsigned>(std::time(nullptr)));
-    int number = std::rand() % 100 + 1;
-    int guess = 0;
-
-    std::cout << "لعبة تخمين الرقم (من 1 إلى 100)!\n";
-
-    while (guess != number) {
-        std::cout << "أدخل تتتتتتخمينك: ";
-        std::cin >> guess;
-
-        if (guess > number)
-            std::cout << "رقم أكبر من المطلوب. جرب رقمًا أصغر!\n";
-        else if (guess < number)
-            std::cout << "رقم أصغر من المطلوب. جرب رقمًا أكبر!\n";
-        else
-            std::cout << "ممتاز! لقد خمنت الرقم الصحيح.\n";
+    int n;
+    cout<<"enter your number: "<<endl;
+    cin>>n;
+    for (int i=1;i<=n ;i++ )
+    {for ( int j=1;j<=5;j++ )
+    {cout<<i<<"x"<<j<<"="<<i*j<<endl;
+       
     }
-
+    cout<<endl;
+    
+    }
+    
+ 
     return 0;
 }
